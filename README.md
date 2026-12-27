@@ -3,6 +3,11 @@
 Competitive online kart racing (CS411 Computer Networks, Project 2).
 A pseudo-3D Mode-7 racer with item boxes and abilities, built on **raw TCP and UDP sockets**.
 
+<p align="center">
+  <img src="docs/images/neon.webp" width="49%" alt="Racing on the neon track">
+  <img src="docs/images/sunny.webp" width="49%" alt="Racing on the sunny track">
+</p>
+
 * 1 server, any number of clients, up to 6 racers per room
 * **Split-screen**: 2 players on one PC, both playing online
 * **Ghosts**: race alone against saved runs of other players (or CPU runs)
